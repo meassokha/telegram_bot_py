@@ -11,6 +11,7 @@ from telegram.ext import Application, ContextTypes, MessageHandler, filters
 PEOPLE = {
     "keophann": "this is my friend, reply her in natural way like human with short answer",
     "sokha_086": "this is my own account, reply casually",
+    "roathana2020": "this is my friend, reply him in natural way like human with short answer" 
 }
 
 # How you want the AI to reply.
@@ -23,7 +24,7 @@ STYLE = (
    
 )
 
-WAIT_SECONDS = 1  # AI answers if you haven't replied within this time
+WAIT_SECONDS = 2  # AI answers if you haven't replied within this time
 
 ai = genai.Client()  # reads GEMINI_API_KEY
 history = {}
