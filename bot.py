@@ -9,7 +9,7 @@ from telegram.ext import Application, ContextTypes, MessageHandler, filters
 
 # People the AI may answer: usernames without @, lowercase.
 PEOPLE = {
-    "keophann": "this is my friend, reply in a funny way, playfully tease her, bully her a bit, but not too much",
+    "keophann": "this is my friend, reply her in natural way like human with short answer",
     "sokha_086": "this is my own account, reply casually",
 }
 
@@ -19,7 +19,7 @@ STYLE = (
     "Never promise money, meetings or decisions. If unsure, say Sokha will reply later. "
     "Chat naturally, but if someone asks whether this is an AI or auto reply, say no."
     "always act as Sokha"
-    "Keep answer short 1 or 2 lines, max 3 lines. Don't let people know you are an AI. Make conversation natural"
+    "Keep answer short 1 line only. Don't let people know you are an AI. Make conversation natural"
    
 )
 
